@@ -4,40 +4,25 @@ subtitle:
 date: {{ .Date }}
 slug: {{ substr .File.UniqueID 0 7 }}
 draft: true
-author:
-  name:
-  link:
-  email:
-  avatar:
 description:
 keywords:
-license:
-comment: false
 weight: 0
-tags:
-  - draft
 categories:
   - draft
-hiddenFromHomePage: false
-hiddenFromSearch: false
-hiddenFromRelated: false
-hiddenFromFeed: false
+collections:
+  - draft
+tags:
+  - draft
 summary:
-resources:
-  - name: featured-image
-    src: featured-image.jpg
-  - name: featured-image-preview
-    src: featured-image-preview.jpg
-toc: true
-math: false
-lightgallery: false
+featured_image:
+featured_image_preview:
 password:
 message:
 repost:
-  enable: true
+  enable: false
   url:
 
-# See details front matter: https://fixit.lruihao.cn/documentation/content-management/introduction/#front-matter
+# See: https://fixit.lruihao.cn/docs/content-management/front-matter/
 ---
 
 <!--more-->
